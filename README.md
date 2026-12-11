@@ -14,6 +14,8 @@ After a push to `main`, check these URLs:
 
 The earlier `jetstream-aerotech.html` file is a local source mockup and is not part of the deployed site.
 
+Hostinger caches `styles.css` for seven days. Whenever the stylesheet changes, update its `?v=` value in `index.html`, `about.html`, and `contact.html` so browsers fetch the new CSS with the deployed HTML.
+
 ## Content to confirm
 
 The Contact page uses the public address `info@jetstreamaerotech.ng`, which Hostinger lists as set up. Confirm the company description, actual services, regulatory approvals, logo and any additional published contact details before adding specific claims.
