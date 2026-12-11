@@ -16,4 +16,4 @@ The earlier `jetstream-aerotech.html` file is a local source mockup and is not p
 
 ## Content to confirm
 
-The Contact page intentionally displays `[ADD APPROVED EMAIL ADDRESS]`. Replace that text with the approved public address and make it a `mailto:` link when the address is provided. Confirm the company description, actual services, regulatory approvals, logo and any published contact details before adding specific claims.
+The Contact page uses the public address `info@jetstreamaerotech.ng`, which Hostinger lists as set up. Confirm the company description, actual services, regulatory approvals, logo and any additional published contact details before adding specific claims.
